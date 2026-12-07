@@ -17,6 +17,10 @@
   <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="GPL-3.0-or-later">
 </p>
 
+![Built with Grok](https://img.shields.io/badge/built%20with-Grok-black)
+
+Built with Grok.
+
 ## Why CoolerHermes
 
 Installing a sideloaded app on an Apple Watch usually sends people to the paid Apple Developer Program ($99 a year). CoolerHermes does not need it. **You can unlock Hermès watch faces and Ultra watch faces without a paid Apple developer account**, using only a free Apple ID, and without jailbreaking your iPhone or Apple Watch.
